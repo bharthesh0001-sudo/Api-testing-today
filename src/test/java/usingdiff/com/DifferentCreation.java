@@ -22,6 +22,7 @@ public class DifferentCreation {
        data2.setCourses(coursesArr);
         System.out.println(data2.getName());
         System.out.println(data2.getLocation());
+        System.out.println(data2.getCourses());
 
         given()
                 .header("content-type","application/json")
@@ -53,6 +54,9 @@ public class DifferentCreation {
                  String actualvalidate=update.jsonPath().getString("name");
         Assert.assertEquals(actualvalidate,"bharathesh Ts");
         System.out.println(update.asPrettyString());
+
+
+
 
 
 
